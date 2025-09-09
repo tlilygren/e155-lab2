@@ -1,0 +1,33 @@
+#Start recording tcl command: 9/8/2025 18:49:59
+#Project Location: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl; Project name: lab2_tl
+prj_open "C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/lab2_tl.rdf"
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_add_source "C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_top_tb.sv"
+prj_add_source "C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_leds_tb.sv"
+prj_add_source "C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_sevensegment_tb.sv"
+prj_add_source "C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv"
+prj_disable_source "C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv"
+prj_disable_source "C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_sevensegment_tb.sv"
+prj_disable_source "C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_leds_tb.sv"
+prj_disable_source "C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_top_tb.sv"
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+prj_run PAR -impl impl_1
+prj_run Export -impl impl_1
+#Stop recording: 9/9/2025 02:46:34

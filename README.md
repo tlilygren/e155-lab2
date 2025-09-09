@@ -1,0 +1,1 @@
+This repository includes the code necessary to complete lab 2 of E155. This code involves a time-multiplexer to simultaneously display independent hexadecimal digits on two seven-segment displays and and adder to display the binary sum of those two hexadecimal digits with external LEDs.

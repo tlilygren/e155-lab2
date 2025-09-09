@@ -1,0 +1,153 @@
+# Reading pref.tcl
+# //  Questa Lattice OEM Edition-64
+# //  Version 2024.2 win64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# Loading project lab2_tdl
+# Compile of lab2_tl_leds.sv was successful.
+# Compile of lab2_tl_leds_tb.sv was successful.
+# Compile of lab2_tl_multiplexer.sv was successful.
+# Compile of lab2_tl_multiplexer_tb.sv was successful.
+# Compile of lab2_tl_sevensegment.sv was successful.
+# Compile of lab2_tl_sevensegment_tb.sv was successful.
+# Compile of lab2_tl_top.sv was successful.
+# Compile of lab2_tl_top_tb.sv was successful.
+# 8 compiles, 0 failed with no errors.
+vsim -gui work.mux_testbench
+# vsim -gui work.mux_testbench 
+# Start time: 02:00:23 on Sep 09,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Error: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer.sv(22): Module 'HSOSC' is not defined.
+#  For instance 'hf_osc' at path 'mux_testbench.dut'
+# Optimization failed
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=1, Warnings=0.
+# Error loading design
+# End time: 02:00:23 on Sep 09,2025, Elapsed time: 0:00:00
+# Errors: 1, Warnings: 2
+vsim -gui work.mux_testbench -L iCE40UP -voptargs=+acc
+# vsim -gui work.mux_testbench -L iCE40UP -voptargs="+acc" 
+# Start time: 02:00:59 on Sep 09,2025
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Loading sv_std.std
+# Loading work.mux_testbench(fast)
+# Loading work.multiplexer(fast)
+# Loading iCE40UP.HSOSC(fast)
+add wave -position insertpoint  \
+sim:/mux_testbench/clk \
+sim:/mux_testbench/reset \
+sim:/mux_testbench/s0 \
+sim:/mux_testbench/s1 \
+sim:/mux_testbench/out \
+sim:/mux_testbench/power
+run 2200000000000
+# ** Error: Assertion error.
+#    Time: 8332852080 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 16665693744 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 141658318704 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 274983785328 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 283316626992 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 408309251952 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 541634718576 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 549967560240 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 674960185200 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 808285651824 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 816618493488 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 941611118448 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 1074936585072 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 1083269426736 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 1208262051696 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 1341587518320 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 1349920359984 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 1474912984944 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 1608238451568 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 1616571293232 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 1741563918192 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 1874889384816 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 1883222226480 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+# ** Error: Assertion error.
+#    Time: 2008214851440 ps  Scope: mux_testbench File: C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv Line: 41
+vsim -gui -L iCE40UP -voptargs=+acc work.leds_testbench
+# End time: 02:08:46 on Sep 09,2025, Elapsed time: 0:07:47
+# Errors: 24, Warnings: 1
+# vsim -gui -L iCE40UP -voptargs="+acc" work.leds_testbench 
+# Start time: 02:08:46 on Sep 09,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vopt-143) Recognized 1 FSM in module "leds_testbench(fast)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.leds_testbench(fast)
+# Loading work.leds(fast)
+add wave -position insertpoint  \
+sim:/leds_testbench/clk \
+sim:/leds_testbench/reset \
+sim:/leds_testbench/s0 \
+sim:/leds_testbench/s1 \
+sim:/leds_testbench/led
+run 1000
+run 1000
+run 200
+run 100
+run 100
+run 100
+run 50
+run 25
+# ** Note: $stop    : C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_leds_tb.sv(49)
+#    Time: 2575 ns  Iteration: 1  Instance: /leds_testbench
+# Break in Module leds_testbench at C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_leds_tb.sv line 49
+vsim -gui -L iCE40UP -voptargs=+acc work.sevensegment_testbench
+# End time: 02:20:23 on Sep 09,2025, Elapsed time: 0:11:37
+# Errors: 0, Warnings: 2
+# vsim -gui -L iCE40UP -voptargs="+acc" work.sevensegment_testbench 
+# Start time: 02:20:23 on Sep 09,2025
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading sv_std.std
+# Loading work.sevensegment_testbench(fast)
+# Loading work.sevensegment(fast)
+add wave -position insertpoint  \
+sim:/sevensegment_testbench/clk \
+sim:/sevensegment_testbench/reset \
+sim:/sevensegment_testbench/s \
+sim:/sevensegment_testbench/seg \
+sim:/sevensegment_testbench/segexpected
+run 100000
+#         16 tests completed with          0 errors
+# ** Note: $stop    : C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_sevensegment_tb.sv(79)
+#    Time: 175 ns  Iteration: 1  Instance: /sevensegment_testbench
+# Break in Module sevensegment_testbench at C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_sevensegment_tb.sv line 79
+# End time: 02:25:50 on Sep 09,2025, Elapsed time: 0:05:27
+# Errors: 0, Warnings: 2

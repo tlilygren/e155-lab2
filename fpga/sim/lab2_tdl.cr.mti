@@ -1,0 +1,53 @@
+C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module multiplexer
+
+Top level modules:
+	multiplexer
+
+} {} {}} C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_top.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_top.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module top
+
+Top level modules:
+	top
+
+} {} {}} C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_top_tb.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_top_tb.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+
+} {} {}} C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_sevensegment.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_sevensegment.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module sevensegment
+
+Top level modules:
+	sevensegment
+
+} {} {}} C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_leds.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_leds.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module leds
+
+Top level modules:
+	leds
+
+} {} {}} C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_multiplexer_tb.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module mux_testbench
+
+Top level modules:
+	mux_testbench
+
+} {} {}} C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_sevensegment_tb.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_sevensegment_tb.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module sevensegment_testbench
+
+Top level modules:
+	sevensegment_testbench
+
+} {} {}} C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_leds_tb.sv {1 {vlog -work work -vopt -sv -stats=none C:/Users/tlilygren/Documents/E155/Labs/Lab2/lab2_tl/source/impl_1/lab2_tl_leds_tb.sv
+Questa Lattice OEM Edition-64 vlog 2024.2 Compiler 2024.05 May 20 2024
+-- Compiling module leds_testbench
+
+Top level modules:
+	leds_testbench
+
+} {} {}}
